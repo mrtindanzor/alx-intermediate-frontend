@@ -1,0 +1,11 @@
+@mixin margin($padding: 10px){
+  margin-inline: $padding;
+}
+
+body {
+  @include margin;
+}
+
+div {
+  @include margin(15px);
+}
